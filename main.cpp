@@ -1,1 +1,2 @@
 void mainfunction();
+void secondfunction();
